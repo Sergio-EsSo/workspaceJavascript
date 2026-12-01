@@ -7,6 +7,11 @@ import FrenteAmplio from './pages/FrenteAmplio'
 import PartidoPopular from './pages/PartidoPopular'
 import PSOE from './pages/PSOE'
 import Vox from './pages/Vox'
+import Eje08 from './pages/Eje08'
+import Eje09 from './pages/eje09'
+import Eje10 from './pages/Eje10'
+import Eje11 from './pages/Eje11'
+import Eje12 from './pages/Eje12'
 
 function App() {
   return (
@@ -18,11 +23,17 @@ function App() {
         <Link to='/pp'>Partido Popular</Link>
         <Link to='/psoe'>PSOE</Link>
         <Link to='/vox'>Vox</Link>
+        <Link to='/Eje08'>Ej08</Link>
+        <Link to='/Eje09'>Ej09</Link>
+        <Link to='/Eje10'>Eje10</Link>
+        <Link to='/Eje11'>Eje11</Link>
+        <Link to='/Eje12'>Eje12</Link>
       </nav>
 
       <main>
         <h1 className="text-amber-300!">Hola mundo</h1>
         <Alumno nombre="Sergio" partido="[TBA]" />
+        <br></br>
       </main>
 
       <Routes>
@@ -32,6 +43,11 @@ function App() {
         <Route path='/pp' element={<PartidoPopular />} />
         <Route path='/psoe' element={<PSOE />} />
         <Route path='/vox' element={<Vox />} />
+        <Route path='/Eje08' element={<Eje08 />} />
+        <Route path='/Eje09' element={<Eje09 />}/>
+        <Route path='/Eje10' element={<Eje10 />}/>
+        <Route path='/Eje11' element={<Eje11 />}/>
+        <Route path='/Eje12' element={<Eje12 />}/>
       </Routes>
     </>
   )
