@@ -8,10 +8,11 @@ import PartidoPopular from './pages/PartidoPopular'
 import PSOE from './pages/PSOE'
 import Vox from './pages/Vox'
 import Eje08 from './pages/Eje08'
-import Eje09 from './pages/eje09'
+import Eje09 from './pages/Eje09'
 import Eje10 from './pages/Eje10'
 import Eje11 from './pages/Eje11'
 import Eje12 from './pages/Eje12'
+import Eje13 from './pages/Eje13'
 
 function App() {
   return (
@@ -28,6 +29,7 @@ function App() {
         <Link to='/Eje10'>Eje10</Link>
         <Link to='/Eje11'>Eje11</Link>
         <Link to='/Eje12'>Eje12</Link>
+        <Link to='/Eje13'>Eje13</Link>
       </nav>
 
       <main>
@@ -48,6 +50,7 @@ function App() {
         <Route path='/Eje10' element={<Eje10 />}/>
         <Route path='/Eje11' element={<Eje11 />}/>
         <Route path='/Eje12' element={<Eje12 />}/>
+        <Route path='/Eje13' element={<Eje13 />}/>
       </Routes>
     </>
   )
