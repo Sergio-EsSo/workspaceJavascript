@@ -13,6 +13,7 @@ import Eje10 from './pages/Eje10'
 import Eje11 from './pages/Eje11'
 import Eje12 from './pages/Eje12'
 import Eje13 from './pages/Eje13'
+import DetectarInactividad from './components/DetectorInactivitad'
 
 function App() {
   return (
@@ -35,6 +36,7 @@ function App() {
       <main>
         <h1 className="text-amber-300!">Hola mundo</h1>
         <Alumno nombre="Sergio" partido="[TBA]" />
+        <DetectarInactividad />
         <br></br>
       </main>
 
