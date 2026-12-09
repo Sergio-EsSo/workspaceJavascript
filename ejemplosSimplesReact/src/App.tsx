@@ -13,7 +13,10 @@ import Eje10 from './pages/Eje10'
 import Eje11 from './pages/Eje11'
 import Eje12 from './pages/Eje12'
 import Eje13 from './pages/Eje13'
+import Ejem13 from './pages/Ejem13'
 import DetectarInactividad from './components/DetectorInactivitad'
+import Eje14 from './pages/Eje14'
+import Eje15 from './pages/Eje15'
 
 function App() {
   return (
@@ -31,6 +34,9 @@ function App() {
         <Link to='/Eje11'>Eje11</Link>
         <Link to='/Eje12'>Eje12</Link>
         <Link to='/Eje13'>Eje13</Link>
+        <Link to='/Ejem13'>Ej13</Link>
+        <Link to='/Eje14'>Ej14</Link>
+        <Link to='/Eje15/33'>Ej15</Link>
       </nav>
 
       <main>
@@ -53,6 +59,10 @@ function App() {
         <Route path='/Eje11' element={<Eje11 />}/>
         <Route path='/Eje12' element={<Eje12 />}/>
         <Route path='/Eje13' element={<Eje13 />}/>
+        <Route path='/Ejem13' element={<Ejem13 />}/>
+        <Route path='/Eje14' element={<Eje14 />}/>
+        <Route path='/Eje15/:id' element={<Eje15 />}/>
+        <Route path="*" element={<p>Pagina no encontrada</p>} />
       </Routes>
     </>
   )
