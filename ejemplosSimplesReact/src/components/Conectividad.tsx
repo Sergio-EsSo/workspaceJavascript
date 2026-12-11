@@ -1,12 +1,12 @@
-import { useState } from "react";
+import { useOnlineStatus } from "../hooks/useOnlineStatus"
 
 export function DetectarConectividad(){
 
-    const [activo, setActivo] = useState(true)
+    const isOnline = useOnlineStatus()
 
-    return(
-
+    return (
+        <p>
+            {isOnline ? 'Conectado a Internet' : 'Sin conexión a Internet'}
+        </p>
     )
 }
-
-export default DetectarConectividad

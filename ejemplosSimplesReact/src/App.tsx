@@ -17,6 +17,7 @@ import Ejem13 from './pages/Ejem13'
 import DetectarInactividad from './components/DetectorInactivitad'
 import Eje14 from './pages/Eje14'
 import Eje15 from './pages/Eje15'
+import { DetectarConectividad } from './components/Conectividad'
 
 function App() {
   return (
@@ -43,6 +44,7 @@ function App() {
         <h1 className="text-amber-300!">Hola mundo</h1>
         <Alumno nombre="Sergio" partido="[TBA]" />
         <DetectarInactividad />
+        <DetectarConectividad />
         <br></br>
       </main>
 
